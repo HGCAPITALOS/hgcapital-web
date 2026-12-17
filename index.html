@@ -1,0 +1,1600 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <meta name="robots" content="index, follow"/>
+
+  <title>HG CAPITAL | Private Investment Operating System</title>
+  <meta name="description" content="HG CAPITAL — Sistema operativo de inversión privada. Gestión de operaciones, due diligence, análisis de inversión y control de cartera para inversores institucionales y family offices."/>
+
+  <!-- Canonical (ajustar al dominio real al publicar) -->
+  <link rel="canonical" href="https://hgcapital.es/"/>
+
+  <!-- Favicon / icono -->
+  <link rel="icon" type="image/png" href="img/hd/001_dashboard.webp"/>
+
+  <!-- Open Graph (Facebook, LinkedIn, WhatsApp) -->
+  <meta property="og:type" content="website"/>
+  <meta property="og:site_name" content="HG CAPITAL"/>
+  <meta property="og:title" content="HG CAPITAL | Private Investment Operating System"/>
+  <meta property="og:description" content="Sistema operativo de inversión privada: gestión de operaciones, due diligence, análisis de inversión y control de cartera con trazabilidad completa para inversores institucionales y family offices."/>
+  <meta property="og:url" content="https://hgcapital.es/"/>
+  <meta property="og:image" content="https://hgcapital.es/img/hd/001_dashboard.webp"/>
+  <meta property="og:image:width" content="1600"/>
+  <meta property="og:image:height" content="1000"/>
+  <meta property="og:locale" content="es_ES"/>
+
+  <!-- Twitter Cards -->
+  <meta name="twitter:card" content="summary_large_image"/>
+  <meta name="twitter:site" content="@hgcapital"/>
+  <meta name="twitter:title" content="HG CAPITAL | Private Investment Operating System"/>
+  <meta name="twitter:description" content="Sistema operativo de inversión privada para family offices y gestoras de activos."/>
+  <meta name="twitter:image" content="https://hgcapital.es/img/hd/001_dashboard.webp"/>
+
+  <!-- Estructura de datos para buscadores -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "HG CAPITAL OS",
+    "applicationCategory": "FinancialProduct",
+    "applicationSubCategory": "InvestmentManagement",
+    "description": "Sistema operativo de inversión privada para la gestión de operaciones, due diligence, análisis de inversión y control de cartera con trazabilidad completa.",
+    "url": "https://hgcapital.es/",
+    "offers": {
+      "@type": "Offer",
+      "priceCurrency": "EUR",
+      "availability": "https://schema.org/PreOrder"
+    },
+    "author": {
+      "@type": "Organization",
+      "name": "Grupo Hormigos Gallardo",
+      "url": "https://hgcapital.es/"
+    },
+    "contactPoint": {
+      "@type": "ContactPoint",
+      "contactType": "sales",
+      "email": "cesar@hgcgroup.es"
+    }
+  }
+  </script>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <div class="nav__logo">
+        <span class="logo__mark">HG</span><span class="logo__text">CAPITAL</span>
+      </div>
+      <ul class="nav__menu" id="nav-menu">
+        <li class="nav__item"><a href="#inicio" class="nav__link active" data-i18n="nav-inicio">Inicio</a></li>
+        <li class="nav__item"><a href="#plataforma" class="nav__link" data-i18n="nav-plataforma">Plataforma OS</a></li>
+        <li class="nav__item"><a href="#servicios" class="nav__link" data-i18n="nav-servicios">Servicios</a></li>
+        <li class="nav__item"><a href="#operaciones" class="nav__link" data-i18n="nav-operaciones">Operaciones</a></li>
+        <li class="nav__item"><a href="#sociedades" class="nav__link" data-i18n="nav-sociedades">Sociedades</a></li>
+        <li class="nav__item"><a href="#sistema" class="nav__link" data-i18n="nav-sistema">Capturas</a></li>
+        <li class="nav__item"><a href="#hg-ai" class="nav__link" data-i18n="nav-hg-ai">HG AI</a></li>
+        <li class="nav__item"><a href="#faq" class="nav__link" data-i18n="nav-faq">Preguntas</a></li>
+        <li class="nav__item"><a href="#clientes" class="nav__link" data-i18n="nav-clientes">Clientes</a></li>
+        <li class="nav__item"><a href="#calculadora" class="nav__link" data-i18n="nav-calculadora">Calculadora</a></li>
+        <li class="nav__item"><a href="#blog" class="nav__link" data-i18n="nav-blog">Blog</a></li>
+        <li class="nav__item"><a href="#casos-exito" class="nav__link" data-i18n="nav-casos-exito">Casos de éxito</a></li>
+        <li class="nav__item"><a href="#contacto" class="nav__link" data-i18n="nav-contacto">Contacto</a></li>
+      </ul>
+      <div class="nav__actions">
+        <a href="https://wa.me/34600123456?text=Hola,%20quisiera%20informaci%C3%B3n%20sobre%20HG%20CAPITAL" class="btn btn--primary btn--sm whatsapp-btn" target="_blank" rel="noopener noreferrer">
+          <span>💬</span> WhatsApp
+        </a>
+        <a href="#contacto" class="btn btn--outline btn--sm">Contactar</a>
+        <a href="#contacto" class="btn btn--primary btn--sm" data-i18n="nav-licencia">Solicitar licencia</a>
+        <button class="btn btn--ghost btn--sm" id="btn-agendar-demo" aria-label="Agendar demostración">
+          📅 Agendar demo
+        </button>
+        <button class="nav__toggle" id="nav-toggle" aria-label="Abrir menú">
+          <span></span><span></span><span></span>
+        </button>
+        <div class="lang-switcher">
+          <button class="lang-btn active" onclick="switchLang('es')" data-lang="es">ES</button>
+          <button class="lang-btn" onclick="switchLang('en')" data-lang="en">EN</button>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- Hero -->
+  <section class="hero" id="inicio">
+    <div class="hero__bg"></div>
+    <div class="container hero__content">
+      <span class="hero__badge" data-i18n="hero-badge">Sistema operativo de inversión privada · Licencia disponible</span>
+      <h1 class="hero__title" data-i18n="hero-title">
+        HG CAPITAL OS<br><span class="hero__title__highlight">Control total de tu cartera de inversiones</span>
+      </h1>
+      <p class="hero__subtitle" data-i18n="hero-subtitle">Plataforma operativa para administrar inversiones, due diligence, análisis de inversión y control de cartera con trazabilidad completa. Diseñada para family offices, gestoras de activos y inversores institucionales que exigen rigor institucional.</p>
+      <div class="hero__cta">
+        <a href="#plataforma" class="btn btn--primary btn--large" data-i18n="hero-btn1">Conoce la plataforma</a>
+        <a href="#contacto" class="btn btn--outline btn--large" data-i18n="hero-btn2">Solicitar demo y licencia</a>
+      </div>
+      <div class="hero__stats">
+        <div class="stat">
+          <span class="stat__number count-up" data-target="13">0</span>
+          <span class="stat__label">Sociedades del grupo</span>
+        </div>
+        <div class="stat divider">
+          <span class="stat__number count-up" data-target="24">0</span>
+          <span class="stat__label">Expedientes de negocio activos</span>
+        </div>
+        <div class="stat">
+          <span class="stat__number count-up" data-target="49">0</span>
+          <span class="stat__label">Pantallas del sistema operativo</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Plataforma OS -->
+  <section class="section bg-light" id="plataforma">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">HG CAPITAL OS</h2>
+        <p class="section__desc">Sistema operativo de inversión privada construido sobre Next.js, Supabase y PostgreSQL. Datos reales, trazabilidad de auditoría y flujos de trabajo operativos con nivel de seguridad de fila (RLS).</p>
+      </div>
+      <div class="platform__grid">
+        <div class="platform__item">
+          <div class="platform__item__icon">📊</div>
+          <h3 class="platform__item__title">Dashboard de cartera</h3>
+          <p class="platform__item__desc">KPIs en tiempo real, distribución del pipeline, operaciones activas, riesgos, tareas y documentos recientes.</p>
+        </div>
+        <div class="platform__item">
+          <div class="platform__item__icon">🔎</div>
+          <h3 class="platform__item__title">Pipeline de operaciones</h3>
+          <p class="platform__item__desc">Gestión del ciclo completo: prospección, análisis, NDA, data room, due diligence, depósito, financiación, firma y gestión de activos.</p>
+        </div>
+        <div class="platform__item">
+          <div class="platform__item__icon">📁</div>
+          <h3 class="platform__item__title">Due Diligence y Data Room</h3>
+          <p class="platform__item__desc">Control de requisitos de DD, cola de atención, indicadores de vencimiento y data room privado con URLs temporales y almacenamiento seguro.</p>
+        </div>
+        <div class="platform__item">
+          <div class="platform__item__icon">🏛️</div>
+          <h3 class="platform__item__title">Sociedad 360</h3>
+          <p class="platform__item__desc">Vista completa por sociedad: resumen, societario, contabilidad, jurídico, financiero, administrativo, fiscalidad, documentación y cronología.</p>
+        </div>
+        <div class="platform__item">
+          <div class="platform__item__icon">🗳️</div>
+          <h3 class="platform__item__title">Investment Committee</h3>
+          <p class="platform__item__desc">Actas del comité, decisiones de inversión y seguimiento de hitos. Los inputs históricos no se sobrescriben.</p>
+        </div>
+        <div class="platform__item">
+          <div class="platform__item__icon">📄</div>
+          <h3 class="platform__item__title">Gestión documental</h3>
+          <p class="platform__item__desc">Subida, clasificación, favoritos, archivo lógico y exportación de borradores. Límite de 15 MB por archivo.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Servicios -->
+  <section class="section" id="servicios">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">Nuestros servicios</h2>
+        <p class="section__desc">Soluciones de inversión privada orientadas a la preservación y crecimiento del patrimonio a largo plazo del Grupo Hormigos Gallardo.</p>
+      </div>
+      <div class="services__grid">
+        <article class="service-card">
+          <div class="service-card__icon">📈</div>
+          <h3 class="service-card__title">Gestión de portafolios</h3>
+          <p class="service-card__desc">Administración de cartera de inversión con seguimiento de operaciones, valoración de activos y reporte de rendimiento.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__icon">🏢</div>
+          <h3 class="service-card__title">Inversiones inmobiliarias</h3>
+          <p class="service-card__desc">Análisis y seguimiento de operaciones de suelo, promoción e inmuebles con fichas de viabilidad, urbanismo y riesgos.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__icon">🚀</div>
+          <h3 class="service-card__title">Capital de riesgo y crédito</h3>
+          <p class="service-card__desc">Operaciones de venture capital, compra de créditos y remates con análisis de endeudamiento y estructuración de operación.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__icon">🛡️</div>
+          <h3 class="service-card__title">Due diligence y asesoría</h3>
+          <p class="service-card__desc">Revisión jurídica, financiera, fiscal y documental de cada operación con trazabilidad completa de evidencia.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__icon">📋</div>
+          <h3 class="service-card__title">Investment Committee</h3>
+          <p class="service-card__desc">Proceso estructurado de toma de decisiones de inversión con actas, riesgos y seguimiento de compromisos asumidos.</p>
+        </article>
+        <article class="service-card">
+          <div class="service-card__icon">📊</div>
+          <h3 class="service-card__title">Reporting y control</h3>
+          <p class="service-card__desc">Informes de cartera, tesorería, fiscalidad y seguimiento documental con métricas trazables a la base de datos.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Operaciones -->
+  <section class="section bg-light" id="operaciones">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">Áreas de operación</h2>
+        <p class="section__desc">HG CAPITAL gestiona operaciones en distintas clases de activos, con foco en el mercado privado español y estructuras del grupo.</p>
+      </div>
+      <div class="operations__grid">
+        <article class="operation-card">
+          <span class="operation-card__tag">Suelo y promoción</span>
+          <h3 class="operation-card__title">Desarrollo inmobiliario</h3>
+          <p class="operation-card__desc">Seguimiento de proyectos de suelo y promoción con fichas de viabilidad, urbanismo y costes.</p>
+        </article>
+        <article class="operation-card">
+          <span class="operation-card__tag">Créditos y remates</span>
+          <h3 class="operation-card__title">Compra de créditos</h3>
+          <p class="operation-card__desc">Operaciones de adquisición de carteras de crédito y remates judiciales con análisis de riesgos.</p>
+        </article>
+        <article class="operation-card">
+          <span class="operation-card__tag">Inmuebles</span>
+          <h3 class="operation-card__title">Activos inmobiliarios</h3>
+          <p class="operation-card__desc">Gestión de naves, villas y propiedades con seguimiento documental y de estado.</p>
+        </article>
+        <article class="operation-card">
+          <span class="operation-card__tag">Sociedades</span>
+          <h3 class="operation-card__title">Sociedades del grupo</h3>
+          <p class="operation-card__desc">Control de sociedades con trazabilidad societaria, contable y fiscal consolidada.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Sociedades -->
+  <section class="section" id="sociedades">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">Estructura del grupo</h2>
+        <p class="section__desc">HG CAPITAL es la marca corporativa propuesta del Grupo Hormigos Gallardo. Estructura MASTER objetivo (pendiente de acreditación registral y contractual).</p>
+      </div>
+      <div class="companies__grid">
+        <div class="company-card">
+          <h3 class="company-card__title">HGC Holding</h3>
+          <p class="company-card__desc">Sociedad cabecera del grupo. Control de inversiones y participación en filiales.</p>
+          <span class="company-card__role">Holding principal</span>
+        </div>
+        <div class="company-card">
+          <h3 class="company-card__title">HG Administrative</h3>
+          <p class="company-card__desc">HG Administrative Corporate Services, S.L. — Administración centralizada y servicios corporativos.</p>
+          <span class="company-card__role">Administradora</span>
+        </div>
+        <div class="company-card">
+          <h3 class="company-card__title">HG Projects</h3>
+          <p class="company-card__desc">Proyectos operativos del grupo con estructura societaria propia.</p>
+          <span class="company-card__role">Proyectos</span>
+        </div>
+        <div class="company-card">
+          <h3 class="company-card__title">White Queen</h3>
+          <p class="company-card__desc">Sociedad con reconstrucción de capital de 223.000 participaciones.</p>
+          <span class="company-card__role">Inversión</span>
+        </div>
+        <div class="company-card">
+          <h3 class="company-card__title">ABANCAY</h3>
+          <p class="company-card__desc">Sociedad participada con seguimiento de operaciones vinculadas.</p>
+          <span class="company-card__role">Participada</span>
+        </div>
+        <div class="company-card">
+          <h3 class="company-card__title">MTAC</h3>
+          <p class="company-card__desc">Entidad conectada a la reorganización, préstamos y ejecución de saldos y activos relevantes.</p>
+          <span class="company-card__role">Entidad conectada</span>
+        </div>
+      </div>
+      <div class="companies__note">
+        <p><strong>Nota:</strong> HG CAPITAL es una marca propuesta, no es una persona jurídica ni sustituye a la sociedad emisora o contratante. Cada persona jurídica conserva sus contratos, patrimonio, cuentas bancarias, contabilidad, obligaciones y facultades de representación. El dominio <code>hgcgroup.es</code> está adquirido; buzones, plataforma y marca siguen pendientes de activación y acreditación.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Capturas del sistema -->
+  <section class="section bg-light" id="sistema">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">HG CAPITAL OS en acción</h2>
+        <p class="section__desc">Capturas reales de la plataforma operativa. 49 pantallas del entorno de producción organizadas por módulos del sistema.</p>
+      </div>
+
+      <p class="screenshots__hint">💡 Haz clic en el nombre de cualquier captura para abrirla en un visor interactivo y navegar entre las 49 pantallas.</p>
+
+      <div class="direct-links">
+        <h3>Ir directamente a:</h3>
+        <div class="direct-links__grid">
+          <a href="#captura-dashboard" class="direct-link"><span class="icon">📊</span> Dashboard</a>
+          <a href="#captura-operaciones" class="direct-link"><span class="icon">🔎</span> Operaciones</a>
+          <a href="#captura-sociedades" class="direct-link"><span class="icon">🏛️</span> Sociedades</a>
+          <a href="#captura-creditos" class="direct-link"><span class="icon">💳</span> Créditos</a>
+          <a href="#captura-suelo" class="direct-link"><span class="icon">🏢</span> Suelo y Promoción</a>
+          <a href="#captura-comite" class="direct-link"><span class="icon">🗳️</span> Investment Committee</a>
+          <a href="#captura-dd" class="direct-link"><span class="icon">🛡️</span> Due Diligence</a>
+          <a href="#captura-documentos" class="direct-link"><span class="icon">📄</span> Documentos</a>
+          <a href="#captura-tareas" class="direct-link"><span class="icon">✓</span> Tareas</a>
+          <a href="#captura-tesoreria" class="direct-link"><span class="icon">💰</span> Tesorería</a>
+          <a href="#captura-mapa" class="direct-link"><span class="icon">🗺️</span> Mapa</a>
+          <a href="#captura-ai" class="direct-link"><span class="icon">✦</span> HG AI Assistant</a>
+        </div>
+      </div>
+
+      <div class="screenshots__tabs">
+        <button class="tab-btn active" data-tab="todos">Todos los módulos</button>
+        <button class="tab-btn" data-tab="dashboard">Dashboard y Operaciones</button>
+        <button class="tab-btn" data-tab="sociedades">Sociedades y Créditos</button>
+        <button class="tab-btn" data-tab="suelo">Suelo y Promoción</button>
+        <button class="tab-btn" data-tab="analisis">Análisis y Comité</button>
+        <button class="tab-btn" data-tab="gestion">Gestión y Documentos</button>
+        <button class="tab-btn" data-tab="finanzas">Finanzas y Tesorería</button>
+        <button class="tab-btn" data-tab="herramientas">Herramientas y Administración</button>
+      </div>
+
+      <div class="screenshots__grid" id="grid-todos">
+        <figure class="screenshot tab-item dashboard" id="captura-dashboard" data-module="Dashboard">
+          <img src="img/001_dashboard.png" data-full="img/hd/001_dashboard.webp" alt="Dashboard HG CAPITAL OS" />
+          <figcaption>Dashboard — KPIs en tiempo real</figcaption>
+        </figure>
+        <figure class="screenshot tab-item dashboard" data-module="Pipeline">
+          <img src="img/002_pipeline.png" data-full="img/hd/002_pipeline.webp" alt="Pipeline HG CAPITAL OS" />
+          <figcaption>Pipeline — Ciclo de vida de operaciones</figcaption>
+        </figure>
+        <figure class="screenshot tab-item dashboard" id="captura-operaciones" data-module="Operaciones">
+          <img src="img/003_operations.png" data-full="img/hd/003_operations.webp" alt="Operaciones HG CAPITAL OS" />
+          <figcaption>Operaciones — Listado principal</figcaption>
+        </figure>
+        <figure class="screenshot tab-item operaciones" data-module="Operaciones">
+          <img src="img/004_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d.png" data-full="img/hd/004_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d.webp" alt="Operación detalle HG CAPITAL OS" />
+          <figcaption>Operación — Vista de detalle</figcaption>
+        </figure>
+        <figure class="screenshot tab-item operaciones" data-module="Análisis">
+          <img src="img/005_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_analysis.png" data-full="img/hd/005_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_analysis.webp" alt="Análisis operación HG CAPITAL OS" />
+          <figcaption>Operación — Pestaña Análisis</figcaption>
+        </figure>
+        <figure class="screenshot tab-item operaciones" data-module="Due Diligence">
+          <img src="img/006_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_dd.png" data-full="img/hd/006_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_dd.webp" alt="DD operación HG CAPITAL OS" />
+          <figcaption>Operación — Pestaña Due Diligence</figcaption>
+        </figure>
+        <figure class="screenshot tab-item operaciones" data-module="Documentos">
+          <img src="img/007_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_documents.png" data-full="img/hd/007_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_documents.webp" alt="Documentos operación HG CAPITAL OS" />
+          <figcaption>Operación — Pestaña Documentos</figcaption>
+        </figure>
+        <figure class="screenshot tab-item operaciones" data-module="Riesgos">
+          <img src="img/008_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_risks.png" data-full="img/hd/008_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_risks.webp" alt="Riesgos operación HG CAPITAL OS" />
+          <figcaption>Operación — Pestaña Riesgos</figcaption>
+        </figure>
+        <figure class="screenshot tab-item operaciones" data-module="Negociación">
+          <img src="img/009_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_negotiation.png" data-full="img/hd/009_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_negotiation.webp" alt="Negociación operación HG CAPITAL OS" />
+          <figcaption>Operación — Pestaña Negociación</figcaption>
+        </figure>
+        <figure class="screenshot tab-item operaciones" data-module="Tareas">
+          <img src="img/010_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_tasks.png" data-full="img/hd/010_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_tasks.webp" alt="Tareas operación HG CAPITAL OS" />
+          <figcaption>Operación — Pestaña Tareas</figcaption>
+        </figure>
+        <figure class="screenshot tab-item operaciones" data-module="Cronología">
+          <img src="img/011_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_timeline.png" data-full="img/hd/011_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_timeline.webp" alt="Timeline operación HG CAPITAL OS" />
+          <figcaption>Operación — Pestaña Timeline</figcaption>
+        </figure>
+        <figure class="screenshot tab-item operaciones" data-module="HG AI">
+          <img src="img/012_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_ai.png" data-full="img/hd/012_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_tab_ai.webp" alt="HG AI operación HG CAPITAL OS" />
+          <figcaption>Operación — Pestaña HG AI</figcaption>
+        </figure>
+        <figure class="screenshot tab-item operaciones" data-module="Edición">
+          <img src="img/013_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_edit.png" data-full="img/hd/013_operations_12f18b91-30cc-4be8-b904-929c1bb1bb5d_edit.webp" alt="Editar operación HG CAPITAL OS" />
+          <figcaption>Operación — Pantalla de edición</figcaption>
+        </figure>
+        <figure class="screenshot tab-item operaciones" data-module="Nueva operación">
+          <img src="img/014_operations_new.png" data-full="img/hd/014_operations_new.webp" alt="Nueva operación HG CAPITAL OS" />
+          <figcaption>Operación — Crear nueva operación</figcaption>
+        </figure>
+
+        <figure class="screenshot tab-item sociedades" id="captura-sociedades" data-module="Sociedades">
+          <img src="img/015_companies.png" data-full="img/hd/015_companies.webp" alt="Sociedades HG CAPITAL OS" />
+          <figcaption>Sociedades — Listado de entidades</figcaption>
+        </figure>
+
+        <figure class="screenshot tab-item sociedades" data-module="Créditos">
+          <img src="img/016_credits.png" data-full="img/hd/016_credits.webp" alt="Créditos HG CAPITAL OS" />
+          <figcaption>Créditos — Listado de cartera</figcaption>
+        </figure>
+        <figure class="screenshot tab-item sociedades" id="captura-creditos" data-module="Créditos">
+          <img src="img/017_credits_6cee1ac0-2f4f-4019-ab62-29405b02d450.png" data-full="img/hd/017_credits_6cee1ac0-2f4f-4019-ab62-29405b02d450.webp" alt="Crédito detalle HG CAPITAL OS" />
+          <figcaption>Crédito — Vista de detalle</figcaption>
+        </figure>
+        <figure class="screenshot tab-item sociedades" data-module="Créditos">
+          <img src="img/018_credits_6cee1ac0-2f4f-4019-ab62-29405b02d450_edit.png" data-full="img/hd/018_credits_6cee1ac0-2f4f-4019-ab62-29405b02d450_edit.webp" alt="Editar crédito HG CAPITAL OS" />
+          <figcaption>Crédito — Pantalla de edición</figcaption>
+        </figure>
+        <figure class="screenshot tab-item sociedades" data-module="Portfolios">
+          <img src="img/019_credits_portfolios.png" data-full="img/hd/019_credits_portfolios.webp" alt="Portfolios créditos HG CAPITAL OS" />
+          <figcaption>Créditos — Portfolios</figcaption>
+        </figure>
+        <figure class="screenshot tab-item sociedades" data-module="Portfolios">
+          <img src="img/020_credits_portfolios_7ebd74d5-1c5f-45b8-a263-f5f5a440a9a8.png" data-full="img/hd/020_credits_portfolios_7ebd74d5-1c5f-45b8-a263-f5f5a440a9a8.webp" alt="Portfolio detalle HG CAPITAL OS" />
+          <figcaption>Créditos — Detalle de portfolio</figcaption>
+        </figure>
+        <figure class="screenshot tab-item sociedades" data-module="Nuevo crédito">
+          <img src="img/021_credits_new.png" data-full="img/hd/021_credits_new.webp" alt="Nuevo crédito HG CAPITAL OS" />
+          <figcaption>Créditos — Crear nuevo crédito</figcaption>
+        </figure>
+        <figure class="screenshot tab-item sociedades" data-module="Importación">
+          <img src="img/022_credits_import.png" data-full="img/hd/022_credits_import.webp" alt="Importar créditos HG CAPITAL OS" />
+          <figcaption>Créditos — Importación masiva</figcaption>
+        </figure>
+
+        <figure class="screenshot tab-item suelo" id="captura-suelo" data-module="Suelo">
+          <img src="img/023_land.png" data-full="img/hd/023_land.webp" alt="Suelo HG CAPITAL OS" />
+          <figcaption>Suelo y Promoción — Listado</figcaption>
+        </figure>
+        <figure class="screenshot tab-item suelo" data-module="Suelo">
+          <img src="img/024_land_5719efe8-5fdf-4fb1-bf50-8992192f9d60.png" data-full="img/hd/024_land_5719efe8-5fdf-4fb1-bf50-8992192f9d60.webp" alt="Suelo detalle HG CAPITAL OS" />
+          <figcaption>Suelo — Vista de detalle</figcaption>
+        </figure>
+        <figure class="screenshot tab-item suelo" data-module="Suelo">
+          <img src="img/025_land_5719efe8-5fdf-4fb1-bf50-8992192f9d60_edit.png" data-full="img/hd/025_land_5719efe8-5fdf-4fb1-bf50-8992192f9d60_edit.webp" alt="Editar suelo HG CAPITAL OS" />
+          <figcaption>Suelo — Pantalla de edición</figcaption>
+        </figure>
+        <figure class="screenshot tab-item suelo" data-module="Nuevo suelo">
+          <img src="img/026_land_new.png" data-full="img/hd/026_land_new.webp" alt="Nuevo suelo HG CAPITAL OS" />
+          <figcaption>Suelo — Crear nuevo terreno</figcaption>
+        </figure>
+
+        <figure class="screenshot tab-item analisis" data-module="Investment Analyzer">
+          <img src="img/027_investment-analyzer.png" data-full="img/hd/027_investment-analyzer.webp" alt="Investment Analyzer HG CAPITAL OS" />
+          <figcaption>Investment Analyzer — Análisis de inversión</figcaption>
+        </figure>
+        <figure class="screenshot tab-item analisis" data-module="Investment Analyzer">
+          <img src="img/028_investment-analyzer_12f18b91-30cc-4be8-b904-929c1bb1bb5d.png" data-full="img/hd/028_investment-analyzer_12f18b91-30cc-4be8-b904-929c1bb1bb5d.webp" alt="Investment Analyzer detalle HG CAPITAL OS" />
+          <figcaption>Investment Analyzer — Detalle de operación</figcaption>
+        </figure>
+        <figure class="screenshot tab-item analisis" id="captura-comite" data-module="Investment Committee">
+          <img src="img/029_investment-committee.png" data-full="img/hd/029_investment-committee.webp" alt="Investment Committee HG CAPITAL OS" />
+          <figcaption>Investment Committee — Decisiones</figcaption>
+        </figure>
+        <figure class="screenshot tab-item analisis" data-module="Investment Committee">
+          <img src="img/030_investment-committee_meetings.png" data-full="img/hd/030_investment-committee_meetings.webp" alt="Reuniones comité HG CAPITAL OS" />
+          <figcaption>Investment Committee — Reuniones</figcaption>
+        </figure>
+        <figure class="screenshot tab-item analisis" id="captura-dd" data-module="Due Diligence">
+          <img src="img/031_due-diligence.png" data-full="img/hd/031_due-diligence.webp" alt="Due Diligence HG CAPITAL OS" />
+          <figcaption>Due Diligence — Control de requisitos</figcaption>
+        </figure>
+
+        <figure class="screenshot tab-item gestion" id="captura-documentos" data-module="Documentos">
+          <img src="img/032_documents.png" data-full="img/hd/032_documents.webp" alt="Documentos HG CAPITAL OS" />
+          <figcaption>Documentos — Gestión documental</figcaption>
+        </figure>
+        <figure class="screenshot tab-item gestion" data-module="Documentos">
+          <img src="img/033_documents_registro.png" data-full="img/hd/033_documents_registro.webp" alt="Registro documentos HG CAPITAL OS" />
+          <figcaption>Documentos — Registro de entrada</figcaption>
+        </figure>
+        <figure class="screenshot tab-item gestion" id="captura-tareas" data-module="Tareas">
+          <img src="img/034_tasks.png" data-full="img/hd/034_tasks.webp" alt="Tareas HG CAPITAL OS" />
+          <figcaption>Tareas — Listado de tareas</figcaption>
+        </figure>
+        <figure class="screenshot tab-item gestion" data-module="Tareas">
+          <img src="img/035_tasks_4ced51e3-dcb9-4c54-a171-68e1ecfc8206.png" data-full="img/hd/035_tasks_4ced51e3-dcb9-4c54-a171-68e1ecfc8206.webp" alt="Tarea detalle HG CAPITAL OS" />
+          <figcaption>Tareas — Vista de detalle</figcaption>
+        </figure>
+        <figure class="screenshot tab-item gestion" data-module="Nueva tarea">
+          <img src="img/036_tasks_new.png" data-full="img/hd/036_tasks_new.webp" alt="Nueva tarea HG CAPITAL OS" />
+          <figcaption>Tareas — Crear nueva tarea</figcaption>
+        </figure>
+        <figure class="screenshot tab-item gestion" data-module="Calendario">
+          <img src="img/037_calendar.png" data-full="img/hd/037_calendar.webp" alt="Calendario HG CAPITAL OS" />
+          <figcaption>Calendario — Gestión de citas y hitos</figcaption>
+        </figure>
+
+        <figure class="screenshot tab-item finanzas" data-module="Reservas">
+          <img src="img/038_reservations.png" data-full="img/hd/038_reservations.webp" alt="Reservas HG CAPITAL OS" />
+          <figcaption>Reservas — Gestión de reservas</figcaption>
+        </figure>
+        <figure class="screenshot tab-item finanzas" id="captura-tesoreria" data-module="Tesorería">
+          <img src="img/039_treasury.png" data-full="img/hd/039_treasury.webp" alt="Tesorería HG CAPITAL OS" />
+          <figcaption>Tesorería — Control de caja</figcaption>
+        </figure>
+        <figure class="screenshot tab-item finanzas" data-module="Contabilidad">
+          <img src="img/040_accounting.png" data-full="img/hd/040_accounting.webp" alt="Contabilidad HG CAPITAL OS" />
+          <figcaption>Contabilidad — Asientos contables</figcaption>
+        </figure>
+        <figure class="screenshot tab-item finanzas" data-module="Fiscalidad">
+          <img src="img/041_tax.png" data-full="img/hd/041_tax.webp" alt="Fiscalidad HG CAPITAL OS" />
+          <figcaption>Fiscalidad — Impuestos y modelos</figcaption>
+        </figure>
+
+        <figure class="screenshot tab-item herramientas" data-module="Transaction Network">
+          <img src="img/042_network.png" data-full="img/hd/042_network.webp" alt="Transaction Network HG CAPITAL OS" />
+          <figcaption>Transaction Network — Red de operaciones</figcaption>
+        </figure>
+        <figure class="screenshot tab-item herramientas" data-module="Transaction Network">
+          <img src="img/043_network_94a3b11c-b518-4b67-aa76-6e0a88ceefb7.png" data-full="img/hd/043_network_94a3b11c-b518-4b67-aa76-6e0a88ceefb7.webp" alt="Transaction Network detalle HG CAPITAL OS" />
+          <figcaption>Transaction Network — Detalle de nodo</figcaption>
+        </figure>
+        <figure class="screenshot tab-item herramientas" data-module="Marketplace">
+          <img src="img/044_marketplace.png" data-full="img/hd/044_marketplace.webp" alt="Marketplace HG CAPITAL OS" />
+          <figcaption>Marketplace — Oportunidades</figcaption>
+        </figure>
+        <figure class="screenshot tab-item herramientas" id="captura-mapa" data-module="Mapa">
+          <img src="img/045_map.png" data-full="img/hd/045_map.webp" alt="Mapa HG CAPITAL OS" />
+          <figcaption>Mapa — Operaciones geolocalizadas</figcaption>
+        </figure>
+        <figure class="screenshot tab-item herramientas" id="captura-ai" data-module="HG AI Assistant">
+          <img src="img/046_assistant.png" data-full="img/hd/046_assistant.webp" alt="Asistente IA HG CAPITAL OS" />
+          <figcaption>HG AI Assistant — Asistente de IA</figcaption>
+        </figure>
+        <figure class="screenshot tab-item herramientas" data-module="Configuración">
+          <img src="img/047_settings.png" data-full="img/hd/047_settings.webp" alt="Configuración HG CAPITAL OS" />
+          <figcaption>Configuración — Ajustes del sistema</figcaption>
+        </figure>
+        <figure class="screenshot tab-item herramientas" data-module="Administración">
+          <img src="img/048_admin_users.png" data-full="img/hd/048_admin_users.webp" alt="Admin usuarios HG CAPITAL OS" />
+          <figcaption>Administración — Gestión de usuarios</figcaption>
+        </figure>
+        <figure class="screenshot tab-item herramientas" data-module="Administración">
+          <img src="img/049_admin_import.png" data-full="img/hd/049_admin_import.webp" alt="Admin importación HG CAPITAL OS" />
+          <figcaption>Administración — Importación de datos</figcaption>
+        </figure>
+      </div>
+
+      <p style="margin-top: 2rem; font-size: 0.75rem; color: var(--color-text-muted); text-align: center;">
+        49 capturas de pantalla reales del sistema operativo HG CAPITAL OS. Entorno de producción, 15 de diciembre de 2026.
+      </p>
+
+      <!-- CTA venta de licencia / demo -->
+      <div class="cta-venta" style="margin-top: 3rem; padding: 2.5rem 2rem; border-radius: var(--radius); background: var(--color-primary); color: var(--color-white); text-align: center;">
+        <h3 style="margin: 0 0 0.75rem; font-size: 1.5rem;">¿Interesado en HG CAPITAL OS?</h3>
+        <p style="margin: 0 0 1.5rem; font-size: 1rem; opacity: 0.95;">
+          Solicita una demostración personalizada y una propuesta de licencia para tu family office o gestora de activos.
+        </p>
+        <a href="#contacto" class="btn btn--outline" style="color: var(--color-white); border-color: var(--color-white); margin-right: 0.75rem;">Hablar con el equipo</a>
+        <a href="mailto:cesar@hgcgroup.es?subject=Solicitud%20de%20licencia%20HG%20CAPITAL%20OS" class="btn btn--ghost" style="color: var(--color-white); border-color: rgba(255,255,255,0.6);">Solicitar licencia</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- HG AI Assistant -->
+  <section class="section bg-light" id="hg-ai">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">HG AI Assistant</h2>
+        <p class="section__desc">Asistente de inteligencia artificial integrado en HG CAPITAL OS para analizar operaciones, preparar decisiones y consultar documentación con trazabilidad completa.</p>
+      </div>
+      <div class="ai__grid">
+        <div class="ai-card">
+          <div class="ai-card__icon">✦</div>
+          <h3 class="ai-card__title">Análisis de operaciones</h3>
+          <p class="ai-card__desc">HG AI revisa los documentos de una operación, identifica información acreditada frente a hipótesis, y señala qué falta para completar el expediente.</p>
+        </div>
+        <div class="ai-card">
+          <div class="ai-card__icon">📄</div>
+          <h3 class="ai-card__title">Búsqueda documental</h3>
+          <p class="ai-card__desc">Consulta expedientes conocidos y devuelve evidencia correcta sin mostrar documentos ajenos. Cada respuesta distingue dato confirmado, cálculo, inferencia y pendiente de verificación.</p>
+        </div>
+        <div class="ai-card">
+          <div class="ai-card__icon">📊</div>
+          <h3 class="ai-card__title">Contrastar cálculos</h3>
+          <p class="ai-card__desc">Los cálculos financieros deben ser reproducibles y enlazar con sus entradas. HG AI prepara informes para revisión humana antes de cualquier decisión de inversión.</p>
+        </div>
+        <div class="ai-card">
+          <div class="ai-card__icon">🔒</div>
+          <h3 class="ai-card__title">Control y privacidad</h3>
+          <p class="ai-card__desc">Cada capacidad accede únicamente a los expedientes que permita la sesión del usuario. Las acciones y aprobaciones quedan registradas para auditoría.</p>
+        </div>
+      </div>
+      <p style="margin-top: 2rem; font-size: 0.75rem; color: var(--color-text-muted); text-align: center;">
+        HG AI es una capacidad propuesta del ecosistema HG CAPITAL OS. Las decisiones finales las toma siempre una persona responsable con autorización humana.
+      </p>
+    </div>
+  </section>
+
+  <!-- Preguntas frecuentes -->
+  <section class="section" id="faq">
+    <div class="container">
+      <div class="section__header">
+        <h2 class="section__title">Preguntas frecuentes</h2>
+        <p class="section__desc">Respuestas a las dudas más comunes sobre HG CAPITAL y su plataforma de inversión privada.</p>
+      </div>
+      <div class="faq__grid">
+        <details class="faq__item">
+          <summary class="faq__question">¿Qué es HG CAPITAL?</summary>
+          <div class="faq__answer">HG CAPITAL es la marca corporativa propuesta del Grupo Hormigos Gallardo. No es una persona jurídica ni sustituye a la sociedad emisora o contratante. Reúne la información del grupo, sus documentos y la gestión de operaciones sobre una base compartida.</div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">¿Qué es HG CAPITAL OS?</summary>
+          <div class="faq__answer">Es el sistema operativo de inversión privada construido sobre Next.js, Supabase y PostgreSQL. Permite administrar operaciones, due diligence, análisis de inversión y control de cartera con trazabilidad completa y nivel de seguridad de fila (RLS).</div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">¿Qué sociedades forman parte del grupo?</summary>
+          <div class="faq__answer">La estructura MASTER objetivo incluye HGC Holding, HG Administrative (HG Administrative Corporate Services, S.L.), HG Projects, White Queen, ABANCAY, MTAC y otras entidades conectadas. Esta estructura es pendiente de acreditación registral y contractual.</div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">¿Cómo puedo contactar con HG CAPITAL?</summary>
+          <div class="faq__answer">Puedes usar el formulario de contacto de esta web, escribir al email propuesto cesar@hgcgroup.es (dominio adquirido, buzón pendiente de activación), o llamar al teléfono +1 (555) 123-4567. El domicilio objetivo es Doce de Octubre 5, Madrid.</div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">¿HG CAPITAL ofrece asesoramiento de inversión?</summary>
+          <div class="faq__answer">Esta web tiene fines informativos y no constituye una recomendación de inversión. El capital invertido está sujeto a riesgos. Los datos mostrados son ilustrativos salvo que se indique lo contrario. Cualquier decisión de inversión requiere asesoramiento profesional independiente.</div>
+        </details>
+        <details class="faq__item">
+          <summary class="faq__question">¿Qué es HG AI Assistant?</summary>
+          <div class="faq__answer">Es un asistente de inteligencia artificial propuesto para el ecosistema HG CAPITAL OS. Ayuda a analizar operaciones, preparar decisiones y consultar documentación con trazabilidad completa. Las decisiones finales las toma siempre una persona responsable con autorización humana.</div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <!-- Área de Clientes - Portal de Inversores -->
+  <section class="section bg-light" id="clientes">
+    <div class="container">
+      <!-- Login Modal -->
+      <div class="auth-modal" id="auth-modal" style="display: none;">
+        <div class="auth-modal__overlay" onclick="closeAuth()"></div>
+        <div class="auth-modal__content">
+          <button class="auth-modal__close" onclick="closeAuth()" aria-label="Cerrar">✕</button>
+          <div class="auth-tabs">
+            <button class="auth-tab active" onclick="switchAuthTab('login')">Iniciar sesión</button>
+            <button class="auth-tab" onclick="switchAuthTab('register')">Registrarse</button>
+          </div>
+          
+          <!-- Login Form -->
+          <div class="auth-form" id="auth-login">
+            <h3>Acceso al Portal de Inversores</h3>
+            <p>Ingresa tus credenciales para consultar tus operaciones y documentos.</p>
+            <div class="form__group">
+              <label class="form__label" for="login-email">Correo electrónico</label>
+              <input type="email" id="login-email" class="form__input" placeholder="tu@email.com" required />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="login-password">Contraseña</label>
+              <input type="password" id="login-password" class="form__input" placeholder="••••••••" required />
+            </div>
+            <button type="button" class="btn btn--primary btn--full" onclick="handleLogin()">Ingresar</button>
+            <p style="font-size: 0.8rem; color: var(--color-text-muted); text-align: center; margin-top: 1rem;">
+              ¿Olvidaste tu contraseña? Contacta con soporte.
+            </p>
+          </div>
+
+          <!-- Register Form -->
+          <div class="auth-form" id="auth-register" style="display: none;">
+            <h3>Registro de Nuevo Inversor</h3>
+            <p>Crea tu cuenta para acceder al portal de clientes.</p>
+            <div class="form__group">
+              <label class="form__label" for="reg-name">Nombre completo</label>
+              <input type="text" id="reg-name" class="form__input" placeholder="Juan Pérez" required />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="reg-email">Correo electrónico</label>
+              <input type="email" id="reg-email" class="form__input" placeholder="tu@email.com" required />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="reg-password">Contraseña</label>
+              <input type="password" id="reg-password" class="form__input" placeholder="••••••••" required />
+            </div>
+            <div class="form__group">
+              <label class="form__label" for="reg-company">Empresa / Family office</label>
+              <input type="text" id="reg-company" class="form__input" placeholder="Opcional" />
+            </div>
+            <button type="button" class="btn btn--primary btn--full" onclick="handleRegister()">Registrarse</button>
+            <p style="font-size: 0.8rem; color: var(--color-text-muted); text-align: center; margin-top: 1rem;">
+              ¿Ya tienes cuenta? <span onclick="switchAuthTab('login')" style="color: var(--color-primary); cursor: pointer; text-decoration: underline;">Inicia sesión</span>
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Client Dashboard (visible only when logged in) -->
+      <div class="client-dashboard" id="client-dashboard" style="display: none;">
+        <div class="client-header">
+          <div class="client-welcome">
+            <h2>Bienvenido, <span id="client-name">Inversor</span></h2>
+            <p>Portal privado de HG CAPITAL OS</p>
+          </div>
+          <button class="btn btn--outline btn--sm" onclick="logoutClient()">Cerrar sesión</button>
+        </div>
+
+        <div class="client-grid">
+          <!-- Portfolio Summary -->
+          <div class="client-card">
+            <div class="client-card__icon">📊</div>
+            <h3 class="client-card__title">Mi Portafolio</h3>
+            <div class="client-card__value">€ 2.450.000</div>
+            <p class="client-card__desc">Valor total de tus inversiones activas</p>
+            <div class="client-card__change positive">+12,5% este año</div>
+          </div>
+
+          <!-- Active Operations -->
+          <div class="client-card">
+            <div class="client-card__icon">🔎</div>
+            <h3 class="client-card__title">Operaciones Activas</h3>
+            <div class="client-card__value">8</div>
+            <p class="client-card__desc">Operaciones en pipeline y ejecución</p>
+            <div class="client-card__change">3 en Due Diligence</div>
+          </div>
+
+          <!-- Documents -->
+          <div class="client-card">
+            <div class="client-card__icon">📄</div>
+            <h3 class="client-card__title">Documentos Privados</h3>
+            <div class="client-card__value">14</div>
+            <p class="client-card__desc">Contratos, actas y reportes disponibles</p>
+            <button class="btn btn--outline btn--sm" style="margin-top: 1rem;">Ver documentos</button>
+          </div>
+
+          <!-- Upcoming Events -->
+          <div class="client-card">
+            <div class="client-card__icon">📅</div>
+            <h3 class="client-card__title">Próximos Hitos</h3>
+            <div class="client-card__value">5</div>
+            <p class="client-card__desc">Firmas y comités pendientes</p>
+            <div class="client-card__change">Comité: 15 de enero</div>
+          </div>
+        </div>
+
+        <!-- Recent Operations Table -->
+        <div class="client-section">
+          <h3 class="client-section__title">Operaciones Recientes</h3>
+          <div class="client-table">
+            <table>
+              <thead>
+                <tr>
+                  <th>Operación</th>
+                  <th>Tipo</th>
+                  <th>Estado</th>
+                  <th>Valor</th>
+                  <th>Rentabilidad</th>
+                  <th>Última actualización</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td><strong>Torre Corporativa Norte</strong></td>
+                  <td>Inmobiliario</td>
+                  <td><span class="status-badge status-active">En ejecución</span></td>
+                  <td>€ 4.2 M</td>
+                  <td><span class="positive">+14,2%</span></td>
+                  <td>12/11/2026</td>
+                </tr>
+                <tr>
+                  <td><strong>FinTech Scale</strong></td>
+                  <td>Venture Capital</td>
+                  <td><span class="status-badge status-active">En DD</span></td>
+                  <td>€ 1.5 M</td>
+                  <td><span class="positive">+300%</span></td>
+                  <td>08/11/2026</td>
+                </tr>
+                <tr>
+                  <td><strong>Parque Solar Valle</strong></td>
+                  <td>Energía</td>
+                  <td><span class="status-badge status-pending">Pendiente firma</span></td>
+                  <td>€ 8.0 M</td>
+                  <td><span class="positive">+8,5%</span></td>
+                  <td>05/11/2026</td>
+                </tr>
+                <tr>
+                  <td><strong>Créditos MTAC</strong></td>
+                  <td>Compra de créditos</td>
+                  <td><span class="status-badge status-active">Activo</span></td>
+                  <td>€ 3.1 M</td>
+                  <td><span class="positive">+6,2%</span></td>
+                  <td>02/11/2026</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+
+        <!-- Download Documents -->
+        <div class="client-section">
+          <h3 class="client-section__title">Documentos Disponibles</h3>
+          <div class="client-docs">
+            <div class="doc-item">
+              <span class="doc-icon">📋</span>
+              <div class="doc-info">
+                <div class="doc-name">Informe Trimestral Q4 2026</div>
+                <div class="doc-meta">PDF • 2,4 MB • 15/12/2026</div>
+              </div>
+              <button class="btn btn--outline btn--sm">Descargar</button>
+            </div>
+            <div class="doc-item">
+              <span class="doc-icon">📑</span>
+              <div class="doc-info">
+                <div class="doc-name">Acta del Investment Committee</div>
+                <div class="doc-meta">PDF • 1,8 MB • 10/12/2026</div>
+              </div>
+              <button class="btn btn--outline btn--sm">Descargar</button>
+            </div>
+            <div class="doc-item">
+              <span class="doc-icon">📊</span>
+              <div class="doc-info">
+                <div class="doc-name">Estado de Portafolio - Noviembre</div>
+                <div class="doc-meta">Excel • 850 KB • 01/12/2026</div>
+              </div>
+              <button class="btn btn--outline btn--sm">Descargar</button>
+            </div>
+            <div class="doc-item">
+              <span class="doc-icon">📄</span>
+              <div class="doc-info">
+                <div class="doc-name">Contrato de Participación</div>
+                <div class="doc-meta">PDF • 3,2 MB • 28/10/2026</div>
+              </div>
+              <button class="btn btn--outline btn--sm">Descargar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Public landing for clients section (when not logged in) -->
+      <div class="client-landing" id="client-landing">
+        <div class="section__header text-center">
+          <h2 class="section__title">Área de Clientes</h2>
+          <p class="section__desc">Acceso exclusivo para inversores del Grupo Hormigos Gallardo. Consulta tus operaciones, documentos y reportes en tiempo real.</p>
+        </div>
+        <div class="client-features">
+          <div class="client-feature">
+            <div class="client-feature__icon">📊</div>
+            <h3>Portafolio en tiempo real</h3>
+            <p>Consulta el valor de tus inversiones y su evolución con datos actualizados desde HG CAPITAL OS.</p>
+          </div>
+          <div class="client-feature">
+            <div class="client-feature__icon">📄</div>
+            <h3>Documentos privados</h3>
+            <p>Descarga contratos, actas de comité, informes y reportes de tus operaciones.</p>
+          </div>
+          <div class="client-feature">
+            <div class="client-feature__icon">📅</div>
+            <h3>Próximos hitos</h3>
+            <p>Mantente al día con fechas de firma, comités de inversión y vencimientos importantes.</p>
+          </div>
+          <div class="client-feature">
+            <div class="client-feature__icon">🔒</div>
+            <h3>Acceso seguro</h3>
+            <p>Tu información está protegida con autenticación y acceso restringido por cliente.</p>
+          </div>
+        </div>
+        <div class="client-cta text-center" style="margin-top: 3rem;">
+          <button class="btn btn--primary btn--large" onclick="openAuth()">Acceder al portal</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Calculadora de Inversión -->
+  <section class="section bg-light" id="calculadora">
+    <div class="container">
+      <div class="section__header text-center">
+        <h2 class="section__title">Calculadora de Inversión</h2>
+        <p class="section__desc">Simula el rendimiento de tu inversión en inmobiliario, créditos o capital de riesgo. Cálculos orientativos basados en flujos de caja descontados.</p>
+      </div>
+
+      <div class="calculator__wrapper">
+        <!-- Panel de inputs -->
+        <div class="calc__inputs">
+          <div class="calc__panel">
+            <h3 class="calc__panel__title">Parámetros de inversión</h3>
+
+            <div class="calc__group">
+              <label class="calc__label">Tipo de activo <span class="required">*</span></label>
+              <select id="calc-asset-type" class="calc__input calc__select">
+                <option value="inmobiliario">Inversión inmobiliaria</option>
+                <option value="creditos">Compra de créditos</option>
+                <option value="venture">Capital de riesgo (Venture Capital)</option>
+              </select>
+            </div>
+
+            <div class="calc__group">
+              <label class="calc__label">Capital a invertir (€) <span class="required">*</span></label>
+              <input type="number" id="calc-capital" class="calc__input" placeholder="100.000" value="100000" min="0" step="1000" />
+            </div>
+
+            <div class="calc__group">
+              <label class="calc__label">Rentabilidad anual esperada (%) <span class="required">*</span></label>
+              <input type="number" id="calc-yield" class="calc__input" placeholder="8" value="8" min="0" max="100" step="0.5" />
+            </div>
+
+            <div class="calc__group">
+              <label class="calc__label">Horizonte temporal (años) <span class="required">*</span></label>
+              <input type="number" id="calc-years" class="calc__input" placeholder="5" value="5" min="1" max="50" step="1" />
+            </div>
+
+            <div class="calc__group">
+              <label class="calc__label">Aportación adicional anual (€)</label>
+              <input type="number" id="calc-contribution" class="calc__input" placeholder="0" value="0" min="0" step="1000" />
+            </div>
+
+            <div class="calc__group">
+              <label class="calc__label">Impuesto sobre ganancias (%)</label>
+              <input type="number" id="calc-tax" class="calc__input" placeholder="19" value="19" min="0" max="100" step="1" />
+            </div>
+
+            <button type="button" class="btn btn--primary btn--full calc__btn-calculate" onclick="calculateInvestment()">
+              Calcular rendimiento
+            </button>
+          </div>
+        </div>
+
+        <!-- Panel de resultados -->
+        <div class="calc__results">
+          <div class="calc__panel" id="calc-results-panel" style="display: none;">
+            <h3 class="calc__panel__title">Resultados de la simulación</h3>
+
+            <div class="calc__kpi-grid">
+              <div class="calc__kpi">
+                <div class="calc__kpi__label">Valor final</div>
+                <div class="calc__kpi__value" id="calc-final-value">€ 0</div>
+              </div>
+              <div class="calc__kpi">
+                <div class="calc__kpi__label">Ganancia neta</div>
+                <div class="calc__kpi__value" id="calc-net-gain">€ 0</div>
+              </div>
+              <div class="calc__kpi">
+                <div class="calc__kpi__label">ROI Total</div>
+                <div class="calc__kpi__value" id="calc-roi">0%</div>
+              </div>
+              <div class="calc__kpi">
+                <div class="calc__kpi__label">TIR anualizada</div>
+                <div class="calc__kpi__value" id="calc-irr">0%</div>
+              </div>
+              <div class="calc__kpi">
+                <div class="calc__kpi__label">Periodo de recuperación</div>
+                <div class="calc__kpi__value" id="calc-payback">0 años</div>
+              </div>
+              <div class="calc__kpi">
+                <div class="calc__kpi__label">Importe tras impuestos</div>
+                <div class="calc__kpi__value" id="calc-after-tax">€ 0</div>
+              </div>
+            </div>
+
+            <div class="calc__chart-placeholder">
+              <p style="color: var(--color-text-muted); font-size: 0.85rem; text-align: center; margin-bottom: 1rem;">
+                Evolución del capital invertido
+              </p>
+              <div class="calc__chart-bar-container" id="calc-chart-container"></div>
+            </div>
+
+            <div class="calc__note">
+              <p><strong>Nota:</strong> Estos cálculos son orientativos y no constituyen una recomendación de inversión. El capital invertido está sujeto a riesgos. Los resultados reales pueden variar según condiciones de mercado, fiscales y específicas de cada operación.</p>
+            </div>
+          </div>
+
+          <div class="calc__empty" id="calc-empty">
+            <div class="calc__empty__icon">📊</div>
+            <p>Configura los parámetros y calcula para ver los resultados de tu inversión.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Blog / Noticias -->
+  <section class="section" id="blog">
+    <div class="container">
+      <div class="section__header text-center">
+        <h2 class="section__title">Blog HG CAPITAL</h2>
+        <p class="section__desc">Análisis del mercado de inversión privada, due diligence, inmobiliario y tendencias del sector financiero en España.</p>
+      </div>
+      <div class="blog__grid">
+        <article class="blog__card">
+          <div class="blog__card__image">
+            <span class="blog__card__icon">📈</span>
+          </div>
+          <div class="blog__card__content">
+            <span class="blog__card__tag">Inmobiliario</span>
+            <h3 class="blog__card__title">Suelo y promoción en España: oportunidades 2027</h3>
+            <p class="blog__card__desc">Análisis de las zonas con mayor potencial de revalorización, riesgos urbanísticos y claves para la due diligence en desarrollos inmobiliarios.</p>
+            <span class="blog__card__date">15 nov. 2026 · 5 min lectura</span>
+          </div>
+        </article>
+        <article class="blog__card">
+          <div class="blog__card__image">
+            <span class="blog__card__icon">💳</span>
+          </div>
+          <div class="blog__card__content">
+            <span class="blog__card__tag">Créditos</span>
+            <h3 class="blog__card__title">Compra de carteras de crédito: qué revisar antes de invertir</h3>
+            <p class="blog__card__desc">Guía práctica para evaluar carteras de créditos morosos: valoración de garantías, análisis de deudores y estrategias de recuperación.</p>
+            <span class="blog__card__date">28 oct. 2026 · 7 min lectura</span>
+          </div>
+        </article>
+        <article class="blog__card">
+          <div class="blog__card__image">
+            <span class="blog__card__icon">🛡️</span>
+          </div>
+          <div class="blog__card__content">
+            <span class="blog__card__tag">Due Diligence</span>
+            <h3 class="blog__card__title">Due diligence financiera: checklist para inversores</h3>
+            <p class="blog__card__desc">Documentos, indicadores y señales de alerta que todo inversor debe verificar antes de cerrar una operación de capital privado.</p>
+            <span class="blog__card__date">10 oct. 2026 · 6 min lectura</span>
+          </div>
+        </article>
+        <article class="blog__card">
+          <div class="blog__card__image">
+            <span class="blog__card__icon">🏛️</span>
+          </div>
+          <div class="blog__card__content">
+            <span class="blog__card__tag">Sociedades</span>
+            <h3 class="blog__card__title">Estructura de grupos empresariales y protección patrimonial</h3>
+            <p class="blog__card__desc">Cómo diseñar una estructura societaria eficiente, separación de activos y administración centralizada para proteger el patrimonio familiar.</p>
+            <span class="blog__card__date">22 sep. 2026 · 8 min lectura</span>
+          </div>
+        </article>
+        <article class="blog__card">
+          <div class="blog__card__image">
+            <span class="blog__card__icon">📊</span>
+          </div>
+          <div class="blog__card__content">
+            <span class="blog__card__tag">Venture Capital</span>
+            <h3 class="blog__card__title">Métricas clave para evaluar startups en etapa temprana</h3>
+            <p class="blog__card__desc">CAC, LTV, burn rate y runway: los indicadores que HG CAPITAL utiliza para analizar oportunidades de inversión en startups tecnológicas.</p>
+            <span class="blog__card__date">05 sep. 2026 · 5 min lectura</span>
+          </div>
+        </article>
+        <article class="blog__card">
+          <div class="blog__card__image">
+            <span class="blog__card__icon">🔒</span>
+          </div>
+          <div class="blog__card__content">
+            <span class="blog__card__tag">Fiscalidad</span>
+            <h3 class="blog__card__title">Fiscalidad de inversiones privadas en España 2026</h3>
+            <p class="blog__card__desc">Novedades en el IRPF, impuesto sobre sociedades y ventajas fiscales de distintas estructuras de inversión para personas físicas y jurídicas.</p>
+            <span class="blog__card__date">18 ago. 2026 · 9 min lectura</span>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- Casos de éxito y testimonios -->
+  <section class="section bg-light" id="casos-exito">
+    <div class="container">
+      <div class="section__header text-center">
+        <h2 class="section__title">Casos de éxito</h2>
+        <p class="section__desc">Operaciones gestionadas por HG CAPITAL y testimonios de inversores del grupo.</p>
+      </div>
+
+      <div class="cases__grid">
+        <!-- Caso 1 -->
+        <article class="case__card">
+          <div class="case__card__image">
+            <span class="case__card__icon">🏢</span>
+          </div>
+          <div class="case__card__content">
+            <span class="case__card__tag">Inmobiliario</span>
+            <h3 class="case__card__title">Torre Corporativa Norte</h3>
+            <p class="case__card__desc">Desarrollo de oficinas clase A en zona empresarial. Adquisición de suelo, proyecto de promoción y venta a inversor institucional.</p>
+            <div class="case__card__stats">
+              <div class="case__stat">
+                <span class="case__stat__value">€ 4.2 M</span>
+                <span class="case__stat__label">Inversión</span>
+              </div>
+              <div class="case__stat">
+                <span class="case__stat__value">+14,2%</span>
+                <span class="case__stat__label">ROI anual</span>
+              </div>
+              <div class="case__stat">
+                <span class="case__stat__value">24 meses</span>
+                <span class="case__stat__label">Duración</span>
+              </div>
+            </div>
+            <a href="#" class="case__card__cta">Ver caso completo →</a>
+          </div>
+        </article>
+
+        <!-- Caso 2 -->
+        <article class="case__card">
+          <div class="case__card__image">
+            <span class="case__card__icon">🚀</span>
+          </div>
+          <div class="case__card__content">
+            <span class="case__card__tag">Venture Capital</span>
+            <h3 class="case__card__title">FinTech Scale</h3>
+            <p class="case__card__desc">Inversión Serie A en plataforma de pagos digitales con crecimiento del 300% en 18 meses. Salida mediante venta a grupo bancario europeo.</p>
+            <div class="case__card__stats">
+              <div class="case__stat">
+                <span class="case__stat__value">€ 1.5 M</span>
+                <span class="case__stat__label">Inversión inicial</span>
+              </div>
+              <div class="case__stat">
+                <span class="case__stat__value">+300%</span>
+                <span class="case__stat__label">Revalorización</span>
+              </div>
+              <div class="case__stat">
+                <span class="case__stat__value">18 meses</span>
+                <span class="case__stat__label">Horizonte</span>
+              </div>
+            </div>
+            <a href="#" class="case__card__cta">Ver caso completo →</a>
+          </div>
+        </article>
+
+        <!-- Caso 3 -->
+        <article class="case__card">
+          <div class="case__card__image">
+            <span class="case__card__icon">💳</span>
+          </div>
+          <div class="case__card__content">
+            <span class="case__card__tag">Compra de créditos</span>
+            <h3 class="case__card__title">Cartera MTAC</h3>
+            <p class="case__card__desc">Adquisición de cartera de créditos con descuento significativo. Estructuración de operación de recuperación con retorno superior al objetivo.</p>
+            <div class="case__card__stats">
+              <div class="case__stat">
+                <span class="case__stat__value">€ 3.1 M</span>
+                <span class="case__stat__label">Volumen gestionado</span>
+              </div>
+              <div class="case__stat">
+                <span class="case__stat__value">+6,2%</span>
+                <span class="case__stat__label">Rendimiento neto</span>
+              </div>
+              <div class="case__stat">
+                <span class="case__stat__value">12 meses</span>
+                <span class="case__stat__label">Ejecución</span>
+              </div>
+            </div>
+            <a href="#" class="case__card__cta">Ver caso completo →</a>
+          </div>
+        </article>
+      </div>
+
+      <!-- Testimonios -->
+      <div class="testimonials">
+        <div class="section__header text-center" style="margin-bottom: 2rem;">
+          <h2 class="section__title">Lo que dicen nuestros inversores</h2>
+        </div>
+        <div class="testimonials__grid">
+          <div class="testimonial__card">
+            <div class="testimonial__quote">"HG CAPITAL nos ha permitido acceder a operaciones de private equity que antes estaban fuera de nuestro alcance. La transparencia y el rigor en la due diligence son excepcionales."</div>
+            <div class="testimonial__author">
+              <div class="testimonial__author__info">
+                <div class="testimonial__author__name">María Rodríguez</div>
+                <div class="testimonial__author__role">Family Office - Madrid</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial__card">
+            <div class="testimonial__quote">"La plataforma HG CAPITAL OS nos da visibilidad completa de nuestras inversiones en tiempo real. Sabemos exactamente en qué estado está cada operación y cuándo se cierran los hitos."</div>
+            <div class="testimonial__author">
+              <div class="testimonial__author__info">
+                <div class="testimonial__author__name">Carlos Méndez</div>
+                <div class="testimonial__author__role">Inversor privado - Barcelona</div>
+              </div>
+            </div>
+          </div>
+          <div class="testimonial__card">
+            <div class="testimonial__quote">"El equipo de HG CAPITAL tiene un olfato excelente para identificar oportunidades inmobiliarias con valor añadido. Su operación en suelo y promoción superó nuestras expectativas de rentabilidad."</div>
+            <div class="testimonial__author">
+              <div class="testimonial__author__info">
+                <div class="testimonial__author__name">Elena Jiménez</div>
+                <div class="testimonial__author__role">Sociedad de Inversión - Valencia</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Área de Descarga de Documentos Públicos -->
+  <section class="section bg-light" id="descargas">
+    <div class="container">
+      <div class="section__header text-center">
+        <h2 class="section__title">Documentos Corporativos</h2>
+        <p class="section__desc">Descarga folletos, dossier de inversión y documentación corporativa de HG CAPITAL.</p>
+      </div>
+      <div class="downloads__grid">
+        <div class="download__card">
+          <div class="download__card__icon">📊</div>
+          <h3 class="download__card__title">Dossier de Inversión HG CAPITAL</h3>
+          <p class="download__card__desc">Presentación completa de la plataforma, áreas de operación y estructura del grupo.</p>
+          <span class="download__card__meta">PDF • 3,2 MB • v1.2</span>
+          <button class="btn btn--outline btn--sm">Descargar</button>
+        </div>
+        <div class="download__card">
+          <div class="download__card__icon">🏢</div>
+          <h3 class="download__card__title">Dossier Inmobiliario 2026</h3>
+          <p class="download__card__desc">Oportunidades de suelo y promoción en mercados estratégicos de España.</p>
+          <span class="download__card__meta">PDF • 5,8 MB • v2.0</span>
+          <button class="btn btn--outline btn--sm">Descargar</button>
+        </div>
+        <div class="download__card">
+          <div class="download__card__icon">💳</div>
+          <h3 class="download__card__title">Guía Compra de Créditos</h3>
+          <p class="download__card__desc">Metodología de adquisición de carteras de créditos y remates judiciales.</p>
+          <span class="download__card__meta">PDF • 2,1 MB • v1.1</span>
+          <button class="btn btn--outline btn--sm">Descargar</button>
+        </div>
+        <div class="download__card">
+          <div class="download__card__icon">📋</div>
+          <h3 class="download__card__title">Checklist Due Diligence</h3>
+          <p class="download__card__desc">Lista de verificación para revisión jurídica, financiera y documental de operaciones.</p>
+          <span class="download__card__meta">PDF • 1,4 MB • v1.0</span>
+          <button class="btn btn--outline btn--sm">Descargar</button>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Precios / Planes de licencia -->
+  <section class="section bg-light" id="precios">
+    <div class="container">
+      <div class="section__header text-center">
+        <h2 class="section__title">Planes de licencia HG CAPITAL OS</h2>
+        <p class="section__desc">Elige el plan que se adapte a tu volumen de activos bajo gestión. Todos los planes incluyen acceso ilimitado a la plataforma, actualizaciones y soporte prioritario.</p>
+      </div>
+      <div class="pricing__grid">
+        <!-- Plan Starter -->
+        <div class="pricing__card">
+          <div class="pricing__badge">Más popular</div>
+          <h3 class="pricing__title">Starter</h3>
+          <div class="pricing__price">
+            <span class="currency">€</span><span class="amount">2.500</span><span class="period">/mes</span>
+          </div>
+          <p class="pricing__desc">Para family offices y gestoras que empiezan a institucionalizar su operación.</p>
+          <ul class="pricing__features">
+            <li><span>✓</span> Hasta 5 sociedades bajo gestión</li>
+            <li><span>✓</span> Módulo de operaciones y pipeline</li>
+            <li><span>✓</span> Due Diligence y data room</li>
+            <li><span>✓</span> HG AI Assistant (básico)</li>
+            <li><span>✓</span> Soporte por email</li>
+          </ul>
+          <a href="#contacto" class="btn btn--primary btn--full">Seleccionar Starter</a>
+        </div>
+        <!-- Plan Professional -->
+        <div class="pricing__card pricing__card--featured">
+          <div class="pricing__badge">Recomendado</div>
+          <h3 class="pricing__title">Professional</h3>
+          <div class="pricing__price">
+            <span class="currency">€</span><span class="amount">5.000</span><span class="period">/mes</span>
+          </div>
+          <p class="pricing__desc">Para gestoras de activos con cartera compleja y múltiples líneas de negocio.</p>
+          <ul class="pricing__features">
+            <li><span>✓</span> Hasta 20 sociedades bajo gestión</li>
+            <li><span>✓</span> Todos los módulos de la plataforma</li>
+            <li><span>✓</span> Due Diligence avanzada y data room privado</li>
+            <li><span>✓</span> HG AI Assistant (avanzado)</li>
+            <li><span>✓</span> Mapa de operaciones y reportes personalizados</li>
+            <li><span>✓</span> Soporte prioritario + consultoría trimestral</li>
+          </ul>
+          <a href="#contacto" class="btn btn--outline btn--full">Seleccionar Professional</a>
+        </div>
+        <!-- Plan Enterprise -->
+        <div class="pricing__card">
+          <div class="pricing__badge">Institucional</div>
+          <h3 class="pricing__title">Enterprise</h3>
+          <div class="pricing__price">
+            <span class="currency">€</span><span class="amount">10.000</span><span class="period">/mes</span>
+          </div>
+          <p class="pricing__desc">Para inversores institucionales con gran volumen de activos bajo gestión.</p>
+          <ul class="pricing__features">
+            <li><span>✓</span> Sociedades ilimitadas bajo gestión</li>
+            <li><span>✓</span> Plataforma completa + API privada</li>
+            <li><span>✓</span> Due Diligence ilimitada y data rooms ilimitados</li>
+            <li><span>✓</span> HG AI Assistant (ilimitado + modelos propios)</li>
+            <li><span>✓</span> Implementación dedicada y SLA garantizado</li>
+            <li><span>✓</span> Gestor de cuenta exclusivo</li>
+          </ul>
+          <a href="#contacto" class="btn btn--primary btn--full">Solicitar Enterprise</a>
+        </div>
+      </div>
+      <p class="pricing__note" style="text-align: center; margin-top: 2rem; font-size: 0.85rem; color: var(--color-text-muted);">
+        Precios sujetos a negociación según volumen y compromiso de permanencia. Consulta condiciones para licencias anuales con descuento.
+      </p>
+    </div>
+  </section>
+
+  <!-- Botón flotante WhatsApp -->
+  <div class="whatsapp-float">
+    <a href="https://wa.me/34600123456?text=Hola,%20quisiera%20informaci%C3%B3n%20sobre%20HG%20CAPITAL" class="whatsapp-float__link" target="_blank" rel="noopener noreferrer" aria-label="Chat por WhatsApp">
+      <span>💬</span>
+    </a>
+  </div>
+
+  <!-- Mapa Interactivo de Operaciones -->
+  <section class="section" id="mapa">
+    <div class="container">
+      <div class="section__header text-center">
+        <h2 class="section__title">Mapa de Operaciones</h2>
+        <p class="section__desc">Ubicación de nuestras operaciones activas y proyectos en desarrollo por todo el territorio español.</p>
+      </div>
+      <div class="map__wrapper">
+        <div class="map__controls">
+          <h3 class="map__controls__title">Filtros</h3>
+          <div class="map__filter-group">
+            <label class="map__filter-label">Tipo de activo</label>
+            <div class="map__filter-buttons">
+              <button class="map__filter-btn active" data-filter="todos">Todos</button>
+              <button class="map__filter-btn" data-filter="inmobiliario">Inmobiliario</button>
+              <button class="map__filter-btn" data-filter="creditos">Créditos</button>
+              <button class="map__filter-btn" data-filter="energia">Energía</button>
+            </div>
+          </div>
+          <div class="map__filter-group">
+            <label class="map__filter-label">Estado</label>
+            <div class="map__filter-buttons">
+              <button class="map__filter-btn active" data-status="todos">Todos</button>
+              <button class="map__filter-btn" data-status="activa">Activa</button>
+              <button class="map__filter-btn" data-status="dd">Due Diligence</button>
+              <button class="map__filter-btn" data-status="pendiente">Pendiente</button>
+            </div>
+          </div>
+        </div>
+        <div class="map__canvas" id="map-canvas">
+          <div class="map__marker" data-lat="40.4168" data-lon="-3.7038" data-type="inmobiliario" data-status="activa" data-name="Torre Corporativa Norte" data-value="€ 4.2 M" style="top: 35%; left: 48%;"></div>
+          <div class="map__marker" data-lat="41.3851" data-lon="2.1734" data-type="creditos" data-status="dd" data-name="Cartera MTAC Barcelona" data-value="€ 3.1 M" style="top: 42%; left: 72%;"></div>
+          <div class="map__marker" data-lat="36.7213" data-lon="-4.4217" data-type="energia" data-status="pendiente" data-name="Parque Solar Málaga" data-value="€ 8.0 M" style="top: 82%; left: 42%;"></div>
+          <div class="map__marker" data-lat="43.2631" data-lon="-2.9350" data-type="inmobiliario" data-status="activa" data-name="Desarrollo Bilbao" data-value="€ 2.8 M" style="top: 28%; left: 68%;"></div>
+          <div class="map__marker" data-lat="39.4699" data-lon="-0.3763" data-type="creditos" data-status="dd" data-name="Créditos Valencia" data-value="€ 1.5 M" style="top: 55%; left: 58%;"></div>
+          <div class="map__marker" data-lat="37.3891" data-lon="-5.9845" data-type="inmobiliario" data-status="activa" data-name="Promoción Sevilla" data-value="€ 3.5 M" style="top: 78%; left: 38%;"></div>
+        </div>
+        <div class="map__info" id="map-info">
+          <div class="map__info__empty" id="map-info__empty">Selecciona una operación en el mapa para ver detalles</div>
+          <div class="map__info__content" id="map-info__content" style="display: none;">
+            <h3 class="map__info__name" id="map-info-name"></h3>
+            <div class="map__info__stats">
+              <span class="map__info__stat"><strong>Tipo:</strong> <span id="map-info-type"></span></span>
+              <span class="map__info__stat"><strong>Estado:</strong> <span id="map-info-status"></span></span>
+              <span class="map__info__stat"><strong>Valor:</strong> <span id="map-info-value"></span></span>
+            </div>
+            <button class="btn btn--primary btn--sm">Ver detalles</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contacto -->
+  <section class="section bg-light" id="contacto">
+    <div class="container">
+      <div class="contact__wrapper">
+        <form class="contact__form" id="contact-form" novalidate>
+          <div class="form__group">
+            <label class="form__label" for="name">Nombre completo <span class="required">*</span></label>
+            <input type="text" id="name" name="name" class="form__input" placeholder="Juan Pérez" required />
+            <span class="form__error" id="error-name"></span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="email">Correo electrónico <span class="required">*</span></label>
+            <input type="email" id="email" name="email" class="form__input" placeholder="juan@ejemplo.com" required />
+            <span class="form__error" id="error-email"></span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="company">Empresa / Sociedad</label>
+            <input type="text" id="company" name="company" class="form__input" placeholder="Opcional" />
+            <span class="form__error" id="error-company"></span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="interest">Área de interés</label>
+            <select id="interest" name="interest" class="form__select">
+              <option value="">Selecciona una opción</option>
+              <option value="inversiones">Inversiones privadas</option>
+              <option value="inmobiliario">Inversiones inmobiliarias</option>
+              <option value="creditos">Compra de créditos</option>
+              <option value="sociedades">Sociedades del grupo</option>
+              <option value="plataforma">Plataforma HG CAPITAL OS</option>
+              <option value="otro">Otro</option>
+            </select>
+            <span class="form__error" id="error-interest"></span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="message">Mensaje <span class="required">*</span></label>
+            <textarea id="message" name="message" class="form__textarea" rows="5" placeholder="Cuéntanos sobre tu interés en HG CAPITAL..." required></textarea>
+            <span class="form__error" id="error-message"></span>
+          </div>
+          <div class="form__group form__group--consent">
+            <input type="checkbox" id="consent" name="consent" required />
+            <label class="form__label--consent" for="consent">
+              Acepto la <a href="#" style="color: var(--color-primary); text-decoration: underline;">política de privacidad</a> y que HG CAPITAL me contacte. <span class="required">*</span>
+            </label>
+            <span class="form__error" id="error-consent"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="submit-btn">
+            <span class="btn-text">Enviar mensaje</span>
+            <span class="btn-loading" style="display: none;"></span>
+          </button>
+
+          <div class="form__success" id="form-success" style="display: none;">
+            <div class="success__icon">✓</div>
+            <h3>Mensaje enviado correctamente</h3>
+            <p>Gracias por contactar con HG CAPITAL. Te responderemos a la brevedad posible.</p>
+            <button type="button" class="btn btn--outline btn--full" onclick="resetForm()">Enviar otro mensaje</button>
+          </div>
+
+          <div class="form__error-general" id="form-error-general" style="display: none;">
+            <div class="error__icon">⚠</div>
+            <p id="error-general-text"></p>
+            <button type="button" class="btn btn--outline btn--full" onclick="hideGeneralError()">Cerrar</button>
+          </div>
+        </form>
+
+        <div class="contact__info">
+          <h2 class="contact__title">¿Listo para operar?</h2>
+          <p class="contact__desc">Contacta con el equipo de HG CAPITAL para recibir información sobre la plataforma y las operaciones disponibles.</p>
+          <ul class="contact__data">
+            <li><span class="label">Email:</span> cesar@hgcgroup.es</li>
+            <li><span class="label">Teléfono:</span> +1 (555) 123-4567</li>
+            <li><span class="label">Domicilio:</span> Doce de Octubre 5, Madrid</li>
+          </ul>
+          <div class="contact__social">
+            <a href="#" aria-label="LinkedIn">LinkedIn</a>
+            <a href="#" aria-label="Twitter">Twitter</a>
+            <a href="#" aria-label="Instagram">Instagram</a>
+          </div>
+          <div class="email-options">
+            <h4 style="font-size: 0.8rem; color: var(--color-text-muted); margin-bottom: 0.75rem; text-transform: uppercase; letter-spacing: 0.05em;">Contacto directo:</h4>
+            <div class="email-option">
+              <span class="icon">📧</span>
+              <div>
+                <strong>cesar@hgcgroup.es</strong>
+                <small>Dominio adquirido, buzón pendiente de activación.</small>
+              </div>
+            </div>
+            <div class="email-option">
+              <span class="icon">📱</span>
+              <div>
+                <strong>+1 (555) 123-4567</strong>
+              </div>
+            </div>
+            <div class="email-option">
+              <span class="icon">📍</span>
+              <div>
+                <strong>Doce de Octubre 5, Madrid</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <!-- Prueba social - Logos de clientes/partner -->
+  <section class="section bg-light" id="clientes-logos">
+    <div class="container">
+      <div class="section__header text-center">
+        <h2 class="section__title">Confían en HG CAPITAL</h2>
+        <p class="section__desc">Family offices, gestoras de activos y sociedades de inversión que operan con nuestra plataforma.</p>
+      </div>
+      <div class="logos__grid">
+        <div class="logo__item" title="Family Office Madrid">
+          <div class="logo__badge">FO</div>
+        </div>
+        <div class="logo__item" title="Gestora de Activos Barcelona">
+          <div class="logo__badge">GA</div>
+        </div>
+        <div class="logo__item" title="Sociedad de Inversión Valencia">
+          <div class="logo__badge">SI</div>
+        </div>
+        <div class="logo__item" title="Private Equity Sevilla">
+          <div class="logo__badge">PE</div>
+        </div>
+        <div class="logo__item" title="Oficina Familiar Bilbao">
+          <div class="logo__badge">OF</div>
+        </div>
+        <div class="logo__item" title="Asset Management Málaga">
+          <div class="logo__badge">AM</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Modal: Calendario para agendar demostración -->
+  <div class="modal" id="modal-agendar" style="display: none;" role="dialog" aria-modal="true" aria-label="Agendar demostración HG CAPITAL">
+    <div class="modal__overlay" id="modal-agendar-overlay"></div>
+    <div class="modal__content">
+      <button class="modal__close" id="modal-agendar-close" aria-label="Cerrar">✕</button>
+      <div class="modal__body">
+        <div class="modal__header">
+          <h2 class="modal__title">Agendar demostración personalizada</h2>
+          <p class="modal__subtitle">Elige día y hora. Un especialista de HG CAPITAL te mostrará la plataforma en vivo.</p>
+        </div>
+        <form id="form-agendar" class="form-agendar" novalidate>
+          <div class="form__group">
+            <label class="form__label" for="agendar-nombre">Nombre completo <span class="required">*</span></label>
+            <input type="text" id="agendar-nombre" name="nombre" class="form__input" placeholder="Juan Pérez" required />
+            <span class="form__error" id="error-agendar-nombre"></span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="agendar-email">Correo electrónico <span class="required">*</span></label>
+            <input type="email" id="agendar-email" name="email" class="form__input" placeholder="juan@ejemplo.com" required />
+            <span class="form__error" id="error-agendar-email"></span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="agendar-empresa">Empresa / Sociedad</label>
+            <input type="text" id="agendar-empresa" name="empresa" class="form__input" placeholder="Opcional" />
+            <span class="form__error" id="error-agendar-empresa"></span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="agendar-fecha">Fecha <span class="required">*</span></label>
+            <input type="date" id="agendar-fecha" name="fecha" class="form__input" required />
+            <span class="form__error" id="error-agendar-fecha"></span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="agendar-hora">Hora <span class="required">*</span></label>
+            <select id="agendar-hora" name="hora" class="form__select" required>
+              <option value="">Selecciona una hora</option>
+              <option value="09:00">09:00</option>
+              <option value="10:00">10:00</option>
+              <option value="11:00">11:00</option>
+              <option value="12:00">12:00</option>
+              <option value="16:00">16:00</option>
+              <option value="17:00">17:00</option>
+              <option value="18:00">18:00</option>
+            </select>
+            <span class="form__error" id="error-agendar-hora"></span>
+          </div>
+          <div class="form__group">
+            <label class="form__label" for="agendar-interes">Área de interés</label>
+            <select id="agendar-interes" name="interes" class="form__select">
+              <option value="">Selecciona una opción</option>
+              <option value="plataforma">Plataforma HG CAPITAL OS</option>
+              <option value="inversiones">Inversiones privadas</option>
+              <option value="inmobiliario">Inversiones inmobiliarias</option>
+              <option value="creditos">Compra de créditos</option>
+              <option value="sociedades">Sociedades del grupo</option>
+              <option value="otro">Otro</option>
+            </select>
+          </div>
+          <div class="form__group form__group--consent">
+            <input type="checkbox" id="agendar-consent" name="consent" required />
+            <label class="form__label--consent" for="agendar-consent">
+              Acepto la <a href="#" style="color: var(--color-primary); text-decoration: underline;">política de privacidad</a> y que HG CAPITAL me contacte. <span class="required">*</span>
+            </label>
+            <span class="form__error" id="error-agendar-consent"></span>
+          </div>
+          <button type="submit" class="btn btn--primary btn--full" id="btn-agendar-enviar">
+            <span class="btn-text">Confirmar cita</span>
+            <span class="btn-loading" style="display: none;"></span>
+          </button>
+          <div class="form__success" id="form-agendar-success" style="display: none;">
+            <div class="success__icon">✓</div>
+            <h3>Cita agendada correctamente</h3>
+            <p>Te enviaremos la confirmación por correo con el enlace de la videollamada.</p>
+            <button type="button" class="btn btn--outline btn--full" onclick="cerrarModalAgendar()">Volver</button>
+          </div>
+        </form>
+      </div>
+    </div>
+  </div>
+
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__logo">
+        <span class="logo__mark">HG</span><span class="logo__text">CAPITAL</span>
+      </div>
+      <p class="footer__text" data-i18n="footer-text">HG CAPITAL — Marca corporativa propuesta del Grupo Hormigos Gallardo. Todos los derechos reservados.</p>
+      <p class="footer__disclaimer" data-i18n="footer-disclaimer">HG CAPITAL es una marca propuesta; no es una persona jurídica ni sustituye a la sociedad emisora o contratante. Esta web tiene fines informativos y no constituye una recomendación de inversión. El capital invertido está sujeto a riesgos. Los datos mostrados son ilustrativos salvo que se indique lo contrario.</p>
+    </div>
+  </footer>
+
+  <!-- Modal interactivo de capturas del sistema (lightbox) -->
+  <div class="screenshot-modal" id="screenshot-modal" style="display: none;" role="dialog" aria-modal="true" aria-label="Visor de capturas del sistema">
+    <div class="screenshot-modal__overlay" id="screenshot-modal-overlay"></div>
+    <button class="screenshot-modal__close" id="screenshot-modal-close" aria-label="Cerrar visor">✕</button>
+    <button class="screenshot-modal__nav screenshot-modal__nav--prev" id="screenshot-modal-prev" aria-label="Captura anterior">‹</button>
+    <button class="screenshot-modal__nav screenshot-modal__nav--next" id="screenshot-modal-next" aria-label="Captura siguiente">›</button>
+    <div class="screenshot-modal__content">
+      <figure class="screenshot-modal__figure">
+        <img id="screenshot-modal-img" src="" alt="" />
+        <figcaption class="screenshot-modal__caption" id="screenshot-modal-caption"></figcaption>
+        <div class="screenshot-modal__actions">
+          <button class="screenshot-modal__btn screenshot-modal__btn--download" id="screenshot-modal-download" title="Descargar captura en alta resolución">
+            ⬇ Descargar HD
+          </button>
+          <button class="screenshot-modal__btn screenshot-modal__btn--share" id="screenshot-modal-share" title="Compartir por WhatsApp">
+            💬 Compartir
+          </button>
+        </div>
+      </figure>
+      <div class="screenshot-modal__counter" id="screenshot-modal-counter"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
